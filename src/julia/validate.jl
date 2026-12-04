@@ -8,7 +8,8 @@ include(joinpath(@__DIR__, "BlueBikes.jl"))
 using .BlueBikes, Random, Statistics, Printf
 
 inst = load_instance()
-@printf("stations %d, docks %d, fleet %d, trips %d\n", inst.N, sum(inst.cap), inst.fleet, size(inst.trips, 1))
+@printf("stations %d, docks %d, fleet %d, trips %d, valet %s\n", inst.N, sum(inst.docks), inst.fleet, size(inst.trips, 1),
+        join([inst.short[i] for i in 1:inst.N if inst.valet[i]], ","))
 wk = [d for d in inst.train if inst.daytype[d] == 1]
 we = [d for d in inst.train if inst.daytype[d] == 2]
 
@@ -58,11 +59,11 @@ write_csv(joinpath(RES, "validation_lp_vs_replay.csv"),
 rng_rows = Any[]
 for d in inst.train, i in 1:inst.N
     lo, hi = cumulative_range(inst.ev[d][i])
-    push!(rng_rows, (d, inst.daytype[d], i, inst.cap[i], length(inst.ev[d][i]), lo, hi, hi - lo))
+    push!(rng_rows, (d, inst.daytype[d], i, inst.docks[i], Int(inst.valet[i]), length(inst.ev[d][i]), lo, hi, hi - lo))
 end
 write_csv(joinpath(RES, "station_day_range.csv"),
-          ["day", "daytype", "idx", "capacity", "events", "cum_min", "cum_max", "range"], rng_rows)
-infeas = count(r -> r[8] > r[4], rng_rows)
+          ["day", "daytype", "idx", "capacity", "valet", "events", "cum_min", "cum_max", "range"], rng_rows)
+infeas = count(r -> r[5] == 0 && r[9] > r[4], rng_rows)
 @printf("station-days whose net-flow range exceeds capacity: %d of %d (%.2f%%)\n",
         infeas, length(rng_rows), 100 * infeas / length(rng_rows))
 
@@ -76,4 +77,5 @@ write_csv(joinpath(RES, "validation_summary.csv"), ["quantity", "value"], [
     ("lp_dual_slope_mismatches", slope_err),
     ("station_days", length(rng_rows)),
     ("station_days_range_exceeds_capacity", infeas),
+    ("valet_stations", count(inst.valet)),
 ])

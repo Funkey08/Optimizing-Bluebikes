@@ -55,14 +55,16 @@ function new_model(; time_limit::Float64 = 600.0, mip_gap::Float64 = 1e-4)
     end
     return m
 end
-solver_name() = (_USE_GRB[] === true) ? "Gurobi" : "HiGHS"
+solver_name() = (new_model(); _USE_GRB[] ? "Gurobi" : "HiGHS")
 
 # ---------------------------------------------------------------------------------------------
 # Data
 # ---------------------------------------------------------------------------------------------
 struct Instance
     N::Int
-    cap::Vector{Int}
+    cap::Vector{Int}                         # effective capacity (= docks, except valet corrals)
+    docks::Vector{Int}                       # physical docks from GBFS
+    valet::Vector{Bool}                      # staffed corral stations (see `flag_valet`)
     lat::Vector{Float64}
     lon::Vector{Float64}
     region::Vector{String}
@@ -127,8 +129,32 @@ function load_instance(; fleet_scale::Float64 = 1.0)
     dist = [haversine(lat[i], lon[i], lat[j], lon[j]) for i in 1:N, j in 1:N]
     nbrs = [sortperm(dist[i, :])[2:end] for i in 1:N]
     ev, evt = build_events(T, N)
-    return Instance(N, cap, lat, lon, region, short, T, daytype, train, test, fleet, dist, nbrs, ev, evt)
+    docks = copy(cap)
+    valet, cap = flag_valet(ev, docks, [d for d in train if daytype[d] == 1], train)
+    return Instance(N, cap, docks, valet, lat, lon, region, short, T, daytype, train, test, fleet, dist, nbrs, ev, evt)
 end
+
+"""
+A few stations absorb far more bikes than they have docks because Bluebikes staff run a valet corral there.
+We flag a station as valet when its median weekday range of cumulative net flow (bikes it must absorb or
+release in one day) exceeds `ratio` times its docks, and give it an effective capacity equal to 1.2 times
+the largest daily range seen in training, so that returns there never fail (as with a real corral).
+"""
+function flag_valet(ev, docks::Vector{Int}, wkdays::Vector{Int}, train::Vector{Int}; ratio = 3.0)
+    N = length(docks)
+    valet = falses(N); cap = copy(docks)
+    for i in 1:N
+        rngs = [(x -> x[2] - x[1])(cumulative_range(ev[d][i])) for d in wkdays]
+        if median(rngs) > ratio * docks[i]
+            valet[i] = true
+            cap[i] = ceil(Int, 1.2 * maximum((x -> x[2] - x[1])(cumulative_range(ev[d][i])) for d in train))
+        end
+    end
+    return Vector{Bool}(valet), cap
+end
+
+"""Weights for the proportional rule: physical docks (a valet corral is filled like a normal station)."""
+fill_weights(inst, caps::Vector{Int}) = [inst.valet[i] ? inst.docks[i] : caps[i] for i in 1:inst.N]
 
 # ---------------------------------------------------------------------------------------------
 # Station-day replay and failure functions
@@ -349,10 +375,12 @@ weekdays and weekends, to minimise expected daily failures (weights π) under fu
     Σ_{i,o,k} y^d_iok = fleet            every bike starts the day in a dock (each day type)
     y^d_iok ≤ w_io                       increments only for the chosen capacity (tight formulation)
     Σ_i Σ_{o: c_io ≠ C_i} w_io ≤ M       at most M stations are reconfigured
+    Σ_{i in g} Σ_o c_io w_io ≤ D_g       (optional) each municipality g keeps its own dock count
 """
 function dock_design(opts::Vector{Vector{Int}}, tabs::Dict{Tuple{Int,Int},Vector{PWL}},
                      caps0::Vector{Int}, fleet::Int, π::Vector{Float64};
-                     D::Int = sum(caps0), M::Int = length(caps0), relax::Bool = false, time_limit = 600.0)
+                     D::Int = sum(caps0), M::Int = length(caps0), relax::Bool = false, time_limit = 600.0,
+                     groups::Union{Nothing,Vector{String}} = nothing)
     N = length(caps0)
     m = new_model(; time_limit = time_limit, mip_gap = 1e-4)
     pairs = [(i, o) for i in 1:N for o in eachindex(opts[i])]
@@ -364,6 +392,13 @@ function dock_design(opts::Vector{Vector{Int}}, tabs::Dict{Tuple{Int,Int},Vector
     end
     @constraint(m, [i = 1:N], sum(w[pid[(i, o)]] for o in eachindex(opts[i])) == 1)
     dockcon = @constraint(m, sum(opts[i][o] * w[pid[(i, o)]] for (i, o) in pairs) <= D)
+    if groups !== nothing
+        for g in unique(groups)
+            members = Set(findall(==(g), groups))
+            @constraint(m, sum(opts[i][o] * w[pid[(i, o)]] for (i, o) in pairs if i in members) <=
+                           sum(caps0[i] for i in members))
+        end
+    end
     changed = [(i, o) for (i, o) in pairs if opts[i][o] != caps0[i]]
     @constraint(m, sum(w[pid[p]] for p in changed; init = 0.0) <= M)
     obj = AffExpr(0.0)
@@ -460,8 +495,9 @@ end
 no_rebalancing() = (inv, d) -> (inv, (moves = 0, km = 0.0, dualB = 0.0, frac = 0.0))
 
 function proportional_policy(inst::Instance, caps::Vector{Int}, B::Real; with_km::Bool = true)
+    w = fill_weights(inst, caps)
     return function (inv, d)
-        target = proportional_target(caps, sum(inv))
+        target = proportional_target(w, sum(inv))
         s, r, a = greedy_to_target(inv, target, B)
         km = with_km ? bike_km(r, a, inst.dist) : 0.0
         return s, (moves = sum(r), km = km, dualB = 0.0, frac = 0.0)
@@ -504,6 +540,6 @@ end
 export Instance, load_instance, replay, failure_matrix, PWL, pwl, value_at, fluid_failures, build_tables,
        max_convexity_violation, station_day_lp, RebalModel, solve!, bike_km, proportional_target,
        greedy_to_target, dock_design, simulate, no_rebalancing, proportional_policy, optimized_policy,
-       write_csv, cumulative_range, new_model, solver_name, ROOT, RES, DAYSEC
+       write_csv, cumulative_range, new_model, solver_name, fill_weights, ROOT, RES, DAYSEC
 
 end # module
