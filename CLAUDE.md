@@ -40,7 +40,8 @@ Bluebikes (Greater Boston bike share) loses trips when a rider finds a station e
 src/python/download_data.py   download Sep+Oct 2026 trip files and the GBFS feeds into data/raw/
 src/python/prepare_data.py    clean trips, match stations to GBFS, write data/processed/*.csv
 src/julia/BlueBikes.jl        module: data loading, replay, failure tables, models, simulator
-src/julia/run_all.jl          runs every experiment and writes results/*.csv
+src/julia/validate.jl         convexity, LP = replay, integrality, dual = slope; station-day range diagnostic
+src/julia/run_all.jl          runs every experiment and writes results/*.csv (sections selectable via ARGS)
 src/python/make_figures.py    figures/*.png from results/
 report/report.md              report source (pandoc markdown with LaTeX math)
 report/build_report.py        markdown -> docx (pandoc) -> formatting fixes (python-docx) -> PDF (Word COM)
@@ -50,7 +51,8 @@ report/build_report.py        markdown -> docx (pandoc) -> formatting fixes (pyt
 ```bash
 py -3.13 src/python/download_data.py
 py -3.13 src/python/prepare_data.py
-julia --project=. src/julia/run_all.jl          # Gurobi if licensed, otherwise HiGHS
+julia -t 4 --project=. src/julia/validate.jl
+julia -t 4 --project=. src/julia/run_all.jl     # ~8 min with Gurobi; `run_all.jl docks` runs one section
 py -3.13 src/python/make_figures.py
 py -3.13 report/build_report.py
 ```
@@ -66,10 +68,36 @@ py -3.13 report/build_report.py
   Integral by total unimodularity. A transportation problem then pairs pickups with drop-offs to measure bike-km.
 - Uncertainty variants: SAA (average over training days), mean-value (fluid average day), robust (station-wise
   worst training day).
-- Dock model: MILP with a binary capacity choice per station, fixed total docks, fleet limit, and a cap on the
-  number of stations that may be reconfigured.
+- Dock model: MILP with a binary capacity choice per station (menu C_i-8..C_i+8 step 2, at least 6 docks),
+  fleet equality per day type, a cap M on stations reconfigured, and (main version) a dock budget per
+  municipality because cities own their stations. The system-wide version is reported for comparison and
+  is used for the marginal values (finite differences of +200 docks / +-200 bikes, plus LP duals).
+- Valet stations: Ames St at Main St (M32037) and Longwood Ave at Binney St (A32004) are flagged by the rule
+  "median weekday range of cumulative net flow > 3 x docks" and match Bluebikes' published valet sites. They get
+  an effective capacity of 1.2 x their largest training range, are excluded from the dock model, and the
+  proportional rule fills them by physical docks (`fill_weights`). Without this they produced ~20% of failures.
+- Fleet = 5,098 bikes docked in the midnight GBFS snapshot of 2026-12-04 (sensitivity 80-120%).
+- Base nightly budget B = 500 moves; sweep 100..2000 and unlimited. h = 0.001 per move (tie-breaker).
 - Evaluation: a coupled, system-wide trip simulator on October 2026 (a failed pickup cancels the trip; a rider who
   finds a full station returns to the nearest station with a free dock).
 
+## Report build (report/)
+- `report.md` holds the text; every number is a `{{key}}` placeholder filled by `collect()` in
+  `build_report.py` from results/*.csv. The build fails if a placeholder has no value. Add new numbers there;
+  never type them into the text.
+- Page budget: Sections 1-7 exactly fill 10 pages (references and appendices follow on pages 11-12). Any
+  addition needs an equal cut. Check page breaks with pdftotext on the PDF (form feed = new page).
+- Tables are kept on one page (rows keep-with-next), so place a table AFTER the paragraph that discusses it;
+  otherwise it leaves a gap at the bottom of the previous page.
+- Body 12 pt TNR, 1.15 spacing, 4 pt after paragraphs; tables and captions 10 pt. Figure widths are set in
+  `report.md` ({width=...}); matplotlib figsize in `make_figures.py` is chosen so fonts print at ~9-10 pt.
+- Windows: Python `open(..., "w")` writes CRLF; pass `newline="\n"` when editing these files by script.
+
+## Open items for the team
+- Fill in teammate names (title block) and the video link (first page) in `report/report.md`.
+- Edit Appendix A (GenAI statement) so it describes each member's actual AI use; it has a bracketed note.
+- Slides (10-minute talk, PDF) and the 5-minute video are not made yet.
+
 ## Status log
-- 2026-12-04: repo scaffolded; Sep and Oct 2026 data downloaded.
+- 2026-12-04: repo scaffolded; Sep and Oct 2026 data downloaded and cleaned (1,106,464 trips, 627 stations).
+- 2026-12-04: models, validation, experiments, figures and the Word/PDF report built; Sections 1-7 = 10 pages.
