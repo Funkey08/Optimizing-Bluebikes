@@ -1,0 +1,17 @@
+quantity,value
+trips_raw,1126788
+trips_in_window,1109715
+dropped_duration,570
+dropped_missing_station,2586
+dropped_unmatched_station,95
+trips_kept,1106464
+fleet_snapshot_bikes_docked,5098
+fleet_snapshot_ebikes,1393
+stations,627
+docks_total,10998
+train_trips,553457
+test_trips,553007
+train_weekdays,21
+train_weekend_days,9
+test_weekdays,21
+test_weekend_days,9
