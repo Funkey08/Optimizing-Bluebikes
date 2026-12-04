@@ -1,0 +1,11 @@
+quantity,value
+model_failures_per_day_base,228.233
+failures_avoided_per_extra_dock,0.0676667
+failures_avoided_per_extra_bike,0.0323333
+failures_added_per_bike_removed,0.0586667
+lp_relaxation_obj,228.233
+lp_dual_dock,0.0833333
+lp_dual_fleet_weekday,-0.0333333
+lp_dual_fleet_weekend,5.55112e-17
+integrality_gap_pct,-3.39342e-11
+integrality_gap_pct_city_M50,0.0246635

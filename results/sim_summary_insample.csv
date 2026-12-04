@@ -1,0 +1,6 @@
+experiment,policy,budget,month,fleet,alpha,demand_scale,days,attempts,lost_pickups,lost_returns,failures,failure_rate_pct,failures_per_day,worst_day_failures,moves_per_night,bike_km_per_night,mean_dual_budget,max_fractional
+insample,none,0,Sep,5098,1,1,30,553457,45800,13240,59040,10.6675,1968,3374,0,0,0,0
+insample,proportional,500,Sep,5098,1,1,30,553457,25070,18995,44065,7.96177,1468.83,2237,483.333,0,0,0
+insample,mean-value,500,Sep,5098,1,1,30,553457,19119,10260,29379,5.30827,979.3,1665,353.833,0,0.0396159,0
+insample,SAA,500,Sep,5098,1,1,30,553457,15880,7025,22905,4.13853,763.5,1388,500,0,0.476778,0
+insample,robust,500,Sep,5098,1,1,30,553457,20041,8293,28334,5.11946,944.467,1533,500,0,1.93233,0

@@ -1,0 +1,628 @@
+idx,short_name,name,capacity,region,net_am
+1,A23097,Webster Ave at Norfolk St,19,Somerville,-9.523809523809524
+2,A32000,Fan Pier,15,Boston,10.80952380952381
+3,A32001,Union Square - Brighton Ave at Cambridge St,19,Boston,-5.0
+4,A32002,Commonwealth Ave at Agganis Way,15,Boston,-0.47619047619047805
+5,A32003,B.U. Central T Stop - 725 Commonwealth Ave,11,Boston,8.095238095238095
+6,A32004,Longwood Ave at Binney St,15,Boston,62.285714285714285
+7,A32005,Brighton Mills - 370 Western Ave,15,Boston,-0.9047619047619051
+8,A32006,Soldiers Field Park - 111 Western Ave,15,Boston,-3.2857142857142847
+9,A32008,Park Dr at Buswell St,15,Boston,-0.8095238095238102
+10,A32009,South End Library - Tremont St at W Newton St,15,Boston,-6.809523809523809
+11,A32010,South Station - 700 Atlantic Ave,35,Boston,6.428571428571427
+12,A32011,Innovation Lab - 125 Western Ave at Batten Way,19,Boston,6.095238095238096
+13,A32012,Packard's Corner - Commonwealth Ave at Brighton Ave,27,Boston,-6.38095238095238
+14,A32013,Surface Rd at India St,19,Boston,8.142857142857142
+15,A32014,Stadium Rd at Western Ave,32,Boston,7.857142857142858
+16,A32015,N. Harvard St at Harvard Way,20,Boston,10.0
+17,A32016,Gardner St at Alcorn St,19,Boston,-3.0476190476190474
+18,A32017,Royce Rd at Commonwealth Ave,15,Boston,-7.476190476190476
+19,A32018,Harborwalk at Central Wharf,23,Boston,-0.5714285714285712
+20,A32019,175 N Harvard St,18,Boston,-7.999999999999999
+21,A32020,Atlantic Ave at Beach St,20,Boston,3.9523809523809517
+22,A32021,Nashua Street at Red Auerbach Way [Extension],32,Boston,-15.047619047619046
+23,A32022,Edwards Playground - Main St at Eden St,19,Boston,-7.238095238095238
+24,A32023,Bunker Hill Community College,23,Boston,-7.476190476190477
+25,A32024,Staniford St at Merrimac St,24,Boston,-5.428571428571429
+26,A32025,Nashua Street at Red Auerbach Way,37,Boston,-14.14285714285714
+27,A32026,Purchase St at Pearl St,19,Boston,12.047619047619047
+28,A32028,Bennington St at Byron St,15,Boston,-1.619047619047619
+29,A32029,Piers Park,15,Boston,-1.8095238095238098
+30,A32030,Maverick Square - Lewis Mall,33,Boston,7.190476190476191
+31,A32031,East Boston Neighborhood Health Center - 20 Maverick Square,14,Boston,3.4761904761904763
+32,A32032,Bremen St at Marion St,11,Boston,-0.04761904761904767
+33,A32033,The Eddy - New St at Sumner St,15,Boston,-2.142857142857143
+34,A32034,Glendon St at Condor St,19,Boston,-0.23809523809523814
+35,A32035,Orient Heights T Stop - Bennington St at Saratoga St,19,Boston,0.33333333333333337
+36,A32036,Boston East - 126 Border St,15,Boston,-1.6666666666666667
+37,A32037,Washington St at Corey Rd,15,Boston,-9.80952380952381
+38,A32039,Bennington St at Constitution Beach,17,Boston,-0.4285714285714286
+39,A32040,Honan Library,15,Boston,-10.285714285714286
+40,A32041,Central Square East Boston,15,Boston,-2.761904761904762
+41,A32042,Surface Rd at Summer St,27,Boston,19.761904761904763
+42,A32044,Maverick St at Massport Path,15,Boston,-0.8095238095238094
+43,A32045,Boston Landing,15,Boston,1.1428571428571423
+44,A32046,Canal St at Causeway St,23,Boston,-10.095238095238098
+45,A32047,Broad St at Central St,15,Boston,8.952380952380953
+46,A32048,Falcon St at Meridian St,19,Boston,-2.8095238095238093
+47,A32049,Gove St at Orleans St,19,Boston,-0.19047619047619047
+48,A32050,Porzio Park,17,Boston,-1.2857142857142856
+49,A32051,Day Sq,16,Boston,0.1428571428571428
+50,A32052,Harvard Stadium: N. Harvard St at Soldiers Field Rd,15,Boston,2.7142857142857144
+51,A32053,Valenti Way at Haverhill St,24,Boston,-10.476190476190474
+52,A32054,Addison St at Saratoga St,19,Boston,-1.2380952380952381
+53,A32055,Airport T Stop - Bremen St at Brooks St,15,Boston,-0.09523809523809534
+54,A32056,Riverway at Brookline Ave,25,Boston,11.476190476190474
+55,A32057,Lewis Mall Wharf,21,Boston,4.761904761904762
+56,A32058,Tremont St at Court St,19,Boston,6.761904761904763
+57,A32059,High St at Federal St,20,Boston,14.999999999999998
+58,A32061,Commercial St at Charter St,19,Boston,-8.142857142857142
+59,A32062,Western Ave at Everett St,17,Boston,-5.285714285714286
+60,A32063,Herter Park,19,Boston,-1.2857142857142856
+61,A32064,Western Ave at Leo Birmingham Pkwy,16,Boston,-0.33333333333333304
+62,A32065,Ashley St at Boardman St,20,Boston,-0.14285714285714285
+63,A32066,Bennington St at Marion St,20,Boston,-1.3333333333333333
+64,A32067,Surface Rd at State Street,15,Boston,1.8571428571428577
+65,A32068,Wood Island T Stop - Vienna St at Bennington St,21,Boston,1.1428571428571428
+66,A32070,Ringer Park - Webley St at Armington St,16,Boston,-2.714285714285714
+67,B32000,Newbury St at Hereford St,23,Boston,1.5714285714285712
+68,B32001,Fenway at Museum Rd,21,Boston,2.1904761904761902
+69,B32002,Ruggles T Stop - Columbus Ave at Melnea Cass Blvd,27,Boston,9.0
+70,B32003,HMS/HSPH - Avenue Louis Pasteur at Longwood Ave,25,Boston,16.476190476190478
+71,B32004,Aquarium T Stop - 200 Atlantic Ave,23,Boston,-2.3809523809523814
+72,B32005,Christian Science Plaza - Massachusetts Ave at Westland Ave,39,Boston,-7.666666666666668
+73,B32006,Colleges of the Fenway - Fenway at Avenue Louis Pasteur,15,Boston,9.380952380952381
+74,B32007,Seaport Square - Seaport Blvd at Northern Ave,23,Boston,18.57142857142857
+75,B32008,Boston City Hall - 28 State St,25,Boston,13.761904761904763
+76,B32009,Fenway at Forsyth Way,19,Boston,4.571428571428571
+77,B32010,Kenmore Square,27,Boston,2.8095238095238093
+78,B32011,Kenmore Square - 660 Beacon St,15,Boston,-0.2857142857142865
+79,B32012,Northeastern University - North Parking Lot,15,Boston,0.33333333333333304
+80,B32013,Brigham Circle - Francis St at Huntington Ave,15,Boston,2.3809523809523796
+81,B32014,Seaport Hotel - Congress St at Seaport Ln,19,Boston,12.380952380952381
+82,B32015,Landmark Center - Brookline Ave at Park Dr,15,Boston,2.333333333333334
+83,B32016,Beacon St at Massachusetts Ave,19,Boston,-7.047619047619046
+84,B32017,Nubian Square - Bolling Building,18,Boston,0.4761904761904763
+85,B32018,Boylston St at Massachusetts Ave,15,Boston,2.19047619047619
+86,B32019,New Edgerly Plaza - Westland Ave at Edgerly Rd,16,Boston,-5.095238095238096
+87,B32020,Burlington Ave at Brookline Ave,15,Boston,3.9523809523809526
+88,B32021,Wentworth Institute of Technology - Huntington Ave at Vancouver St,14,Boston,1.6190476190476188
+89,B32022,Roxbury YMCA - Warren St at MLK Blvd,10,Boston,-0.4285714285714286
+90,B32023,MLK Blvd at Washington St,15,Boston,-4.333333333333333
+91,B32024,Pilgrim Rd at Brookline Ave,19,Boston,-5.19047619047619
+92,B32025,Uphams Corner T Stop - Magnolia St at Dudley St,15,Boston,-0.9047619047619048
+93,B32026,Washington St at Melnea Cass Blvd,19,Boston,-0.3809523809523805
+94,B32027,NCAAA - Walnut Ave at Crawford St,15,Boston,-2.9523809523809526
+95,B32028,Grove Hall Library - 41 Geneva Ave,15,Boston,-0.5238095238095238
+96,B32029,Columbia Rd at Ceylon St,15,Boston,-0.7619047619047619
+97,B32030,Walnut Ave at Warren St,15,Boston,-3.380952380952381
+98,B32031,Bowdoin St at Quincy St,15,Boston,-0.8571428571428572
+99,B32032,Government Center - Cambridge St at Court St,40,Boston,2.095238095238095
+100,B32033,Huntington Ave at Mass Art,15,Boston,7.047619047619048
+101,B32034,Boylston St at Jersey St,15,Boston,-2.904761904761905
+102,B32035,Cleveland Circle,15,Boston,-3.285714285714286
+103,B32036,One Brigham Circle,15,Boston,-0.5714285714285712
+104,B32037,Deerfield St at Commonwealth Ave,43,Boston,17.61904761904762
+105,B32038,Chestnut Hill Ave at Ledgemere Rd,19,Boston,-1.2380952380952381
+106,B32039,Huntington Ave at Colburn St,19,Boston,-5.0
+107,B32040,Ipswich St at Van Ness St,15,Boston,-0.4285714285714288
+108,B32041,Chestnut Hill Ave at Winship St ,19,Boston,-1.9047619047619047
+109,B32043,Reservoir Rd at Beacon St,15,Boston,-0.04761904761904745
+110,B32045,Walnut Ave at Humboldt Ave,15,Boston,-0.4285714285714286
+111,B32055,Bartlett St at John Eliot Sq,15,Boston,-5.0476190476190474
+112,B32056,Tremont St at Hamilton Pl,19,Boston,1.5238095238095237
+113,B32057,Blue Hill Ave at Southwood St,15,Boston,-1.2857142857142858
+114,B32058,Lansdowne T Stop,52,Boston,-2.095238095238095
+115,B32059,Whittier St Health Center,19,Boston,-0.2857142857142857
+116,B32060,Commonwealth Ave at Granby St,16,Boston,11.238095238095237
+117,B32061,One Beacon St,16,Boston,5.2857142857142865
+118,B32062,Forsyth St at Huntington Ave,15,Boston,2.80952380952381
+119,B32063,St. Alphonsus St at Tremont St,18,Boston,-7.095238095238096
+120,B32064,Flat 9 at Whittier,15,Boston,0.1428571428571428
+121,B32065,Massachusetts Ave at Boylston St.,24,Boston,9.571428571428573
+122,B32067,Commonwealth Ave at Blandford Mall,20,Boston,15.238095238095237
+123,B32068,Park Street T Stop - Tremont St at Park St,28,Boston,1.333333333333334
+124,B32069,Huntington Ave at St. Alphonsus St,16,Boston,0.6666666666666661
+125,B32070,Smith St at Parker St,19,Boston,-4.333333333333333
+126,B32071,St. Alphonsus St at Horadan Way,15,Boston,-1.1428571428571432
+127,B32072,Prentiss St at Mindoro St,16,Boston,0.4285714285714286
+128,B32092,Congress St at Boston Wharf Rd,19,Boston,11.666666666666668
+129,C23015,Pope John Paul II Park - Neponset Trail at Hallet St,19,Boston,0.0
+130,C23045,Morton St T,15,Boston,-0.19047619047619047
+131,C23109,Cedar Grove T Stop,18,Boston,0.047619047619047616
+132,C32000,Tremont St at E Berkeley St,19,Boston,-6.2857142857142865
+133,C32001,Roxbury Crossing T Stop - Columbus Ave at Tremont St,23,Boston,-5.761904761904763
+134,C32002,Boston Medical Center - E Concord St at Harrison Ave,19,Boston,2.666666666666666
+135,C32003,Back Bay T Stop - Dartmouth St at Stuart St,19,Boston,-1.6666666666666679
+136,C32004,Massachusetts Ave at Columbus Ave,14,Boston,-3.904761904761905
+137,C32005,Washington St at Lenox St,15,Boston,-1.8095238095238098
+138,C32006,Washington St at Rutland St,27,Boston,2.095238095238095
+139,C32007,Prudential Center - 101 Huntington Ave,18,Boston,9.04761904761905
+140,C32008,Boylston St at Fairfield St,19,Boston,12.571428571428573
+141,C32009,Dorchester Ave at Gillette Park,15,Boston,-0.6190476190476195
+142,C32010,Congress St at Sleeper St,23,Boston,15.952380952380953
+143,C32011,Harbor St at Channel St,16,Boston,4.571428571428571
+144,C320111,Andrew T Stop - Dorchester Ave (West),8,Boston,-2.9523809523809526
+145,C320112,Andrew T Stop - Dorchester Ave (East),7,Boston,-2.8571428571428568
+146,C320121,Adams St at Robinson St,12,Boston,-0.28571428571428575
+147,C32013,JFK/UMass T Stop,31,Boston,-2.428571428571429
+148,C32014,University of Massachusetts Boston - Campus Center,19,Boston,3.6666666666666665
+149,C32015,Dudley Town Common - Mt Pleasant Ave at Blue Hill Ave,15,Boston,-2.904761904761905
+150,C32016,W Broadway at Dorchester St,17,Boston,-3.904761904761904
+151,C32017,South Boston Library - 646 E Broadway,15,Boston,-5.2857142857142865
+152,C32018,E Cottage St at Columbia Rd,19,Boston,-7.095238095238095
+153,C32019,Uphams Corner,15,Boston,-1.0
+154,C32020,ID Building East,17,Boston,5.380952380952381
+155,C32021,ID Building West,19,Boston,9.095238095238095
+156,C32022,Newmarket Square T Stop - Massachusetts Ave at Newmarket Square,15,Boston,1.5238095238095237
+157,C32023,Murphy Skating Rink - 1880 Day Blvd,19,Boston,-4.095238095238095
+158,C32024,State Street at Channel Center,19,Boston,-1.0476190476190474
+159,C32025,Ink Block - Harrison Ave at Herald St,27,Boston,-3.7619047619047614
+160,C32026,Au Bon Pain Way at Fid Kennedy Ave,18,Boston,1.0476190476190477
+161,C32027,Franklin Park - Seaver St at Humboldt Ave,15,Boston,-1.5714285714285714
+162,C32028,The Lawn on D,19,Boston,1.4761904761904763
+163,C32029,W Broadway at D St,23,Boston,-12.142857142857142
+164,C32030,Franklin Park Zoo - Franklin Park Rd at Blue Hill Ave,14,Boston,-0.4761904761904763
+165,C32031,Ryan Playground - Dorchester Ave at Harbor View St,15,Boston,-4.142857142857143
+166,C32032,Congress St at Northern Ave,15,Boston,0.5238095238095237
+167,C32033,Savin Hill T Stop - S Sydney St at Bay St,14,Boston,0.19047619047619047
+168,C32034,Watermark Seaport - Boston Wharf Rd at Seaport Blvd,15,Boston,13.142857142857142
+169,C32035,Troy Boston,14,Boston,-6.238095238095237
+170,C32036,Seaport Blvd at Sleeper St,15,Boston,7.047619047619046
+171,C32037,Four Corners - 157 Washington St,11,Boston,-0.8095238095238095
+172,C32038,Washington St at Talbot Ave,17,Boston,0.04761904761904767
+173,C32039,Park St at Norwell St,15,Boston,-0.047619047619047616
+174,C32040,Gallivan Blvd at Adams St,15,Boston,0.09523809523809523
+175,C32041,Fields Corner T Stop,15,Boston,-0.4285714285714286
+176,C32042,Washington St at Bowdoin St,15,Boston,-0.04761904761904756
+177,C32043,Talbot Ave At Blue Hill Ave,15,Boston,-0.6666666666666667
+178,C32044,Blue Hill Ave at Almont St,19,Boston,-0.14285714285714285
+179,C32045,Mattapan T Stop,15,Boston,-0.5238095238095238
+180,C32046,Roslindale Village - Washington St,15,Boston,-0.6666666666666667
+181,C32047,Roslindale Village - South St,15,Boston,-2.3333333333333335
+182,C32048,Archdale Rd at Washington St,15,Boston,-0.6190476190476191
+183,C32049,Thetford Ave at Norfolk St,15,Boston,-1.3333333333333333
+184,C32050,Mattapan Library,15,Boston,0.19047619047619052
+185,C32051,Farragut Rd at E. 6th St,23,Boston,-4.761904761904763
+186,C32052,Columbia Rd at Tierney Community Center,19,Boston,-4.571428571428571
+187,C32053,Broadway T Stop,27,Boston,-8.095238095238095
+188,C32054,Shawmut Ave at Herald St,20,Boston,-2.0952380952380953
+189,C32055,Codman Square Library,17,Boston,-1.2380952380952381
+190,C32056,Tremont St at Northampton St,19,Boston,-6.857142857142856
+191,C32057,Harrison Ave at Mullins Way,19,Boston,-6.904761904761904
+192,C32059,Belgrade Ave at Walworth St,15,Boston,-0.761904761904762
+193,C32060,Tremont St at W. Dedham St,15,Boston,-4.857142857142857
+194,C32061,Albany St at E. Brookline St,15,Boston,9.333333333333336
+195,C32062,Ashmont T Stop,15,Boston,0.0
+196,C32063,Mass Ave T Stop,16,Boston,-6.428571428571429
+197,C32064,Sydney St at Carson St,19,Boston,1.095238095238095
+198,C32065,Adams St at Mallet St.,15,Boston,-0.6190476190476191
+199,C32066,Dorchester Ave at King St,15,Boston,-0.6190476190476191
+200,C32067,Washington St at Peters Park,19,Boston,-1.8095238095238093
+201,C32068,Northampton St at Fellows St,19,Boston,4.047619047619048
+202,C32069,Damrell St at Old Colony,19,Boston,-9.095238095238097
+203,C32070,300 Summer St,15,Boston,8.19047619047619
+204,C32071,Northern Ave at Haul Rd,20,Boston,1.904761904761905
+205,C32072,Washington St at Northampton St,20,Boston,-1.4761904761904763
+206,C32073,Walk Hill St at American Legion,16,Boston,-0.33333333333333337
+207,C32074,Harambee Park - Westview St at Blue Hill Ave,16,Boston,-0.04761904761904756
+208,C32075,Huntington Ave at Exeter St,20,Boston,8.285714285714286
+209,C32076,Warren Ave at Dartmouth St,15,Boston,-3.9999999999999996
+210,C32077,Columbus Ave at W. Canton St,19,Boston,-7.619047619047619
+211,C32078,Northbourne Rd at Hyde Park Ave,19,Boston,-1.1904761904761907
+212,C32079,American Legion Hwy at Cummins Hwy,15,Boston,-1.4285714285714286
+213,C32080,Mt. Hope St at Hyde Park Ave,19,Boston,-0.9523809523809524
+214,C32081,Washington St at Denton Terr,19,Boston,-2.0952380952380953
+215,C32082,Bike Town at Moakley Park,15,Boston,-0.33333333333333337
+216,C32083,Washington St at Walsh Playground,19,Boston,-0.14285714285714285
+217,C32084,Fairmount St at Washington St,15,Boston,-0.19047619047619047
+218,C32085,Centre St at W. Roxbury Post Office,19,Boston,-0.047619047619047616
+219,C32086,Centre St at Parkway YMCA,19,Boston,-0.47619047619047616
+220,C32087,Spring St at Powell St,19,Boston,0.14285714285714285
+221,C32088,Central Ave at River St,15,Boston,0.047619047619047616
+222,C32089,Hyde Park Ave at Walk Hill St,15,Boston,-2.380952380952381
+223,C32090,Geiger Gibson Community Health Center,19,Boston,-1.9047619047619049
+224,C32091,645 Summer St,19,Boston,0.8095238095238093
+225,C32092,Blue Hill Ave at Havelock St,18,Boston,-0.47619047619047616
+226,C32093,Harrison Ave at E. Dedham St,19,Boston,-3.7142857142857153
+227,C32094,2 Hummingbird Lane at Olmsted Green,17,Boston,-0.19047619047619047
+228,C32095,Bellevue T Stop,19,Boston,-0.5714285714285714
+229,C32096,Knoll St at Centre St,19,Boston,-0.5238095238095238
+230,C32099,Circuit Drive at American Legion Hwy,19,Boston,-0.09523809523809523
+231,C32100,Hyde Park Ave at Arlington St,19,Boston,0.047619047619047616
+232,C32101,American Legion Hwy at Hyde Park Ave,19,Boston,0.0
+233,C32102,Walnut Ave at School St,19,Boston,-2.1904761904761907
+234,C32103,Morton St at Gallivan Blvd,15,Boston,-0.14285714285714285
+235,C32104,Cleary Sq,16,Boston,-0.7142857142857143
+236,C32105,606 American Legion Hwy at Canterbury St,18,Boston,-0.9523809523809526
+237,C32106,555 Metropolitan Ave,18,Boston,-0.09523809523809523
+238,C32107,Pier 4 Blvd at Autumn Ln,19,Boston,12.523809523809524
+239,C32108,Beach St at Freeport St,19,Boston,0.28571428571428575
+240,C32109,Centre St at Allandale St,23,Boston,0.6190476190476191
+241,C32110,Talbot Ave T Station,19,Boston,0.7142857142857142
+242,C32111,Four Corners/Geneva T Stop,15,Boston,-0.047619047619047616
+243,C32112,Meaney Playground - Pleasant St at E Cottage St,16,Boston,-5.761904761904762
+244,C32113,Hancock St at Pleasant St,19,Boston,-3.238095238095238
+245,C32114,780 Morrissey Blvd,15,Boston,-0.5238095238095238
+246,C32115,Washington St at W Dedham St,15,Boston,-2.238095238095238
+247,C32116,Dorchester Ave at Savin Hill Ave,15,Boston,-2.904761904761905
+248,C32117,135 Morrissey Blvd,19,Boston,0.09523809523809534
+249,C32119,C St at Baxter St,17,Boston,-8.761904761904763
+250,C32120,Mary Ellen McCormack - Sterling Square,15,Boston,-1.4285714285714286
+251,C32130,Shattuck / Franklin Park Tennis Courts,19,Boston,0.0
+252,C3298,Moraine St at Centre St,20,Boston,-6.333333333333333
+253,C33086,Alabama St at Messinger St,15,Boston,0.047619047619047616
+254,C45102,Myrtle St at Fellsway (Rt. 28),15,Everett,-0.380952380952381
+255,C602635,Oxford Park,11,Revere,0.0
+256,C82345,99 Harvard St,19,Brookline,-4.428571428571429
+257,D32000,Cambridge St at Joy St,14,Boston,-0.6666666666666643
+258,D32001,New Balance - 20 Guest St,15,Boston,2.619047619047619
+259,D32002,Washington St at Waltham St,15,Boston,-7.2857142857142865
+260,D32003,Faneuil St at Bothwell Rd,20,Boston,-3.380952380952381
+261,D32004,Arch St at Franklin St,31,Boston,18.42857142857143
+262,D32005,Copley Square - Dartmouth St at Boylston St,31,Boston,10.476190476190474
+263,D32006,Lewis Wharf at Atlantic Ave,31,Boston,-12.80952380952381
+264,D32007,Boylston St at Arlington St,31,Boston,4.714285714285714
+265,D32008,Rowes Wharf at Atlantic Ave,15,Boston,3.7619047619047628
+266,D32009,Congress St at Boston City Hall,31,Boston,5.3809523809523805
+267,D32010,Cross St at Hanover St,19,Boston,-5.714285714285714
+268,D32011,Stuart St at Charles St,18,Boston,0.09523809523809579
+269,D32012,Post Office Square,19,Boston,12.476190476190474
+270,D32013,Boylston St at Berkeley St,19,Boston,12.0
+271,D32014,Tremont St at West St,15,Boston,-0.7142857142857144
+272,D32015,Chinatown Gate Plaza,19,Boston,7.095238095238095
+273,D32016,Charles Circle - Charles St at Cambridge St,19,Boston,-2.5238095238095255
+274,D32017,Mugar Way at Beacon St,19,Boston,-0.6190476190476204
+275,D32018,Boston Convention and Exhibition Center - Summer St at West Side Dr,19,Boston,5.761904761904762
+276,D32019,Chinatown T Stop,19,Boston,-0.33333333333333215
+277,D32020,Main St at Austin St,11,Boston,-4.7142857142857135
+278,D32021,Warren St at Chelsea St,23,Boston,-2.095238095238095
+279,D32023,Spaulding Rehabilitation Hospital - Charlestown Navy Yard,19,Boston,7.047619047619048
+280,D32024,Beacon St at Charles St,39,Boston,-5.571428571428571
+281,D32025,Charles St S at Stuart St,16,Boston,-0.3333333333333335
+282,D32026,Hayes Square - Vine St at Moulton St,19,Boston,-0.6666666666666661
+283,D32027,Boston Public Market - Surface Rd at Sudbury St,32,Boston,-4.19047619047619
+284,D32028,Brighton Center - Washington St at Cambridge St,17,Boston,-2.3809523809523814
+285,D32029,Washington St at Brock St,15,Boston,-1.2857142857142856
+286,D32030,Washington St at Temple Pl,19,Boston,5.000000000000001
+287,D32031,Oak Square - 615 Washington St,15,Boston,-1.1904761904761905
+288,D32032,Silber Way,19,Boston,14.904761904761905
+289,D32033,Commonwealth Ave at Chiswick Rd,19,Boston,-3.0476190476190474
+290,D32034,Commonwealth Ave at Kelton St,15,Boston,-8.142857142857144
+291,D32035,Harvard Ave at Brainerd Rd,15,Boston,-6.80952380952381
+292,D32036,Main St at Baldwin St,19,Boston,-4.428571428571429
+293,D32037,Medford St at Charlestown BCYF,19,Boston,-7.190476190476191
+294,D32038,Main St at Thompson Sq,15,Boston,-4.714285714285714
+295,D32039,Charlestown Navy Yard,23,Boston,11.19047619047619
+296,D32040,Williams St at Washington St,23,Boston,-4.0
+297,D32041,Stony Brook T Stop,19,Boston,-4.095238095238096
+298,D32042,Park Plaza at Charles St S.,19,Boston,4.952380952380953
+299,D32043,Harrison Ave at Bennet St,19,Boston,1.8095238095238084
+300,D32044,Pearl St at Milk St,20,Boston,15.666666666666666
+301,D32045,Dartmouth St at Newbury St,19,Boston,3.095238095238095
+302,D32046,Boylston St at Exeter St,19,Boston,4.0476190476190474
+303,D32047,Clarendon St at Newbury St,19,Boston,10.619047619047619
+304,D32048,Shawmut Ave at Oak St W,15,Boston,-2.5238095238095237
+305,D32049,Stuart St at Berkeley St,19,Boston,7.666666666666666
+306,D32050,Blossom St at Charles St,15,Boston,-0.9523809523809526
+307,D32051,Main St at Devens St,20,Boston,-4.9523809523809526
+308,D32052,Jamaica St at South St,19,Boston,-4.19047619047619
+309,D32053,Sullivan Square,19,Boston,-0.9999999999999996
+310,D32054,The Overlook at St. Gabriel's,19,Boston,-5.6190476190476195
+311,D32055,Boylston St at Dartmouth St,19,Boston,3.5238095238095246
+312,D32057,Clinton St at North St,18,Boston,0.2857142857142858
+313,D32058,Brighton Ave at Linden St,19,Boston,-11.142857142857142
+314,D32059,Shawmut Ave at Lenox St,19,Boston,-1.4285714285714288
+315,D32060,Hood Park,23,Boston,-1.619047619047619
+316,D32061,Lenox St at Kendall St,17,Boston,-1.5714285714285716
+317,D32062,Stuart St at Church St,20,Boston,1.2857142857142856
+318,D32063,Commonwealth Ave at Fidelis Way,12,Boston,-5.80952380952381
+319,D32064,Main St at Salem St,20,Boston,-8.38095238095238
+320,D32065,Constitution Rd at Chelsea St,20,Boston,-2.9523809523809526
+321,D32066,Medford St at McNulty Ct,20,Boston,-3.5238095238095237
+322,D32067,Chelsea St at Medford St,20,Boston,8.523809523809524
+323,D320670,Commonwealth Ave at Chestnut Hill Dr,19,Boston,-2.4285714285714284
+324,D32068,Cross St at Stillman St,16,Boston,-3.714285714285714
+325,D32069,Shawmut Ave at E Berkeley St,16,Boston,-3.0
+326,D32070,Rutherford Ave at Bunker Hill Industrial Park,20,Boston,-1.7142857142857142
+327,D32071,Rutherford Ave at Main St,16,Boston,-2.142857142857143
+328,D32072,Walbridge St at Commonwealth Ave,19,Boston,-9.190476190476192
+329,D32073,39 Brighton Ave,16,Boston,-6.6190476190476195
+330,D32074,Market St at Mapleton St,16,Boston,-3.333333333333333
+331,D32075,Gardner St at Harvard Ave,15,Boston,-5.809523809523809
+332,D32076,Oak Square - Washington St at Bigelow St,20,Boston,-4.571428571428572
+333,D32077,Washington St at Mina Way,15,Boston,-0.5238095238095237
+334,D32078,Franklin St at Cambridge St,19,Boston,-5.238095238095238
+335,D32079,Cambridge St at Warren St,15,Boston,-1.2380952380952386
+336,D32080,Rugg Rd at Braintree St,15,Boston,-4.333333333333333
+337,D32081,Boylston T Stop,17,Boston,1.571428571428572
+338,D32082,Charlestown Navy Yard Ferry Terminal,24,Boston,-1.0000000000000004
+339,D33208,DeSalvo Park,11,Revere,0.047619047619047616
+340,E32001,Curtis Hall - South St at Centre St,15,Boston,-3.8571428571428577
+341,E32002,Jamaicaway at Perkins St,20,Boston,-4.0476190476190474
+342,E32003,Hyde Square - Centre St at Perkins St,19,Boston,-7.095238095238095
+343,E32004,Egleston Square - Atherton St at Washington St,15,Boston,-3.3809523809523805
+344,E32005,Green Street T Stop - Green St at Amory St,23,Boston,-3.000000000000001
+345,E32006,Jackson Square T Stop,18,Boston,-2.80952380952381
+346,E32007,S Huntington at Heath St,20,Boston,-2.6190476190476195
+347,E32008,Centre St at Seaverns Ave,15,Boston,0.1904761904761907
+348,E32009,Shawmut T Stop,19,Boston,-0.1904761904761907
+349,E32010,Forest Hills,40,Boston,-0.4761904761904763
+350,E32011,The Dimock Center,16,Boston,-1.5714285714285716
+351,E32012,Martha Eliot Health Center,16,Boston,-1.2857142857142856
+352,E32013,Hyde Park Library,15,Boston,0.0
+353,E32014,Ross Playground,19,Boston,0.5238095238095237
+354,E32015,Lincoln St at Empire St,19,Boston,-7.904761904761904
+355,E32016,Commonwealth Ave at Naples Rd,19,Boston,-4.619047619047619
+356,E32017,Butler T Stop,15,Boston,-0.09523809523809523
+357,E32018,Truman Parkway at Fairmount Ave,19,Boston,0.047619047619047616
+358,E32044,Heath St at Columbus Ave,18,Boston,-4.761904761904762
+359,F32001,Main St at Brooks Park,11,Somerville,-2.0476190476190474
+360,F32002,Medford Sq - Riverside Ave at River St,11,Somerville,0.38095238095238093
+361,F32003,Tufts Sq - Main St at Medford St,11,Somerville,-3.142857142857143
+362,F32004,Harris Park,11,Everett,-1.0476190476190477
+363,F32005,Haines Square,11,Everett,-1.2380952380952381
+364,F32006,Hormel Stadium,11,Somerville,-1.2380952380952381
+365,F32007,West Medford Square (Bower St at Harvard Ave),11,Arlington,-1.8095238095238098
+366,F32008,Logan Park,11,Somerville,-0.6190476190476191
+367,F32009,Hickey Park,19,Somerville,-0.47619047619047616
+368,F32011,Carr Park,11,Everett,-0.2857142857142857
+369,F32012,Steve Miller Dr at Winthrop St (Medford High),11,Arlington,0.23809523809523808
+370,F32013,Governors Ave at Lawrence Rd,11,Somerville,-0.23809523809523808
+371,F32014,Winthrop Circle,11,Somerville,-0.33333333333333337
+372,F32015,Mystic Valley Parkway at River Station,12,Arlington,0.1428571428571428
+373,F32016,Mystic Ave at Crescent St,11,Somerville,-0.380952380952381
+374,F32017,490 Boston Ave,11,Somerville,0.0
+375,G32001,Malden Center T Station,11,Everett,3.2857142857142856
+376,G32002,Northern Strand at Main St,11,Everett,0.0
+377,G32003,Malden High School,11,Everett,-1.285714285714286
+378,G32004,Northern Strand at Bike Kitchen ,11,Everett,-0.14285714285714285
+379,G32005,Kierstead Park ,11,Everett,-0.2857142857142857
+380,G32006,Maplewood Square,11,Everett,-0.47619047619047616
+381,H32001,Cary Square,12,Chelsea,-0.09523809523809523
+382,H320010,615 Broadway,11,Chelsea,0.1428571428571429
+383,H32002,Bellingham Square,11,Chelsea,0.047619047619047616
+384,H32003,Chelsea Square,11,Chelsea,0.5238095238095237
+385,H32005,Chelsea Station,11,Chelsea,1.714285714285714
+386,H32006,855 Broadway,11,Chelsea,-0.6666666666666666
+387,K13452,Upper Falls Greenway Pettee Square,15,Newton,0.2857142857142857
+388,K22004,Babcock St at Dwight St,15,Brookline,-7.190476190476191
+389,K32001,Coolidge Corner - Beacon St at Centre St,19,Brookline,-8.095238095238095
+390,K32002,Beacon St at Tappan St,25,Brookline,-7.095238095238096
+391,K32003,Brookline Village MBTA at Pearl Street,25,Brookline,1.7142857142857135
+392,K32004,JFK Crossing at Harvard St. / Thorndike St.,15,Brookline,-4.6190476190476195
+393,K32005,Brookline Town Hall,15,Brookline,-1.571428571428572
+394,K32006,Commonwealth Ave At Babcock St,15,Brookline,-2.0
+395,K32007,St Mary's,15,Brookline,-1.4285714285714288
+396,K32008,Tappan St at Brookline Hills MBTA,15,Brookline,-1.1904761904761907
+397,K32009,Cypress St at Clark Playground,15,Brookline,-5.0
+398,K32010,High St at Cypress St,15,Brookline,-4.333333333333333
+399,K32011,Washington Sq,15,Brookline,-5.238095238095238
+400,K32012,Marion St at Harvard St,15,Brookline,-6.952380952380952
+401,K32015,1200 Beacon St,15,Brookline,-6.476190476190476
+402,K32017,Harvard St and Stedman St,15,Brookline,-6.428571428571429
+403,K32506,Marion St at Park St,12,Brookline,-4.3809523809523805
+404,K32507,Parkway Rd at Brookline Ave,15,Brookline,0.5714285714285716
+405,K32511,Washington St at Pond Ave,19,Brookline,-3.2857142857142856
+406,K36346,Pleasant St at Beacon St,15,Brookline,-2.8095238095238093
+407,L32001,Railroad Lot and Minuteman Bikeway,11,Arlington,-0.23809523809523814
+408,L320013,Mass Ave at Alewife Greenway,12,Arlington,-0.8095238095238098
+409,L32002,Linwood St at Minuteman Bikeway,11,Arlington,-3.6190476190476186
+410,L32003,Mass Ave at Grafton St,11,Arlington,-1.0952380952380951
+411,L32004,Broadway at Grafton St,11,Arlington,-2.047619047619048
+412,L32005,Thorndike Field at Minuteman Bikeway,11,Arlington,-1.2380952380952381
+413,L32007,Swan Place at Minuteman Bikeway,11,Arlington,-3.0476190476190474
+414,L32008,Lake St. at Minuteman Bikeway,11,Arlington,-5.666666666666666
+415,L32009,Mill St. at Minuteman Bikeway,11,Arlington,-1.7619047619047619
+416,L32010,Medford St at Warren St,11,Arlington,-2.0476190476190474
+417,M32002,One Kendall Square at Hampshire St / Portland St,19,Cambridge,7.476190476190478
+418,M32003,One Broadway / Kendall Sq at Main St / 3rd St,23,Cambridge,20.904761904761905
+419,M32004,Kendall T,23,Cambridge,22.904761904761905
+420,M32005,MIT Stata Center at Vassar St / Main St,35,Cambridge,34.42857142857143
+421,M32006,MIT at Mass Ave / Amherst St,31,Cambridge,12.857142857142861
+422,M32007,Cambridge St - at Columbia St / Webster Ave,15,Cambridge,-10.142857142857142
+423,M32009,Lafayette Square at Mass Ave / Main St / Columbia St,15,Cambridge,-1.9047619047619042
+424,M32011,Central Square at Mass Ave / Essex St,19,Cambridge,-2.4761904761904745
+425,M32012,Central Sq Post Office / Cambridge City Hall at Mass Ave / Pleasant St,17,Cambridge,-7.0476190476190474
+426,M32013,Cambridge Main Library at Broadway / Trowbridge St,19,Cambridge,2.6190476190476204
+427,M32014,Harvard University Housing - 115 Putnam Ave at Peabody Terrace,15,Cambridge,-11.904761904761905
+428,M32015,Vassal Lane at Tobin VLUS,24,Cambridge,0.7619047619047619
+429,M32016,Harvard Kennedy School at Bennett St / Eliot St,23,Cambridge,19.904761904761905
+430,M32017,Harvard Square at Brattle St / Eliot St,15,Cambridge,10.714285714285714
+431,M32018,Harvard Square at Mass Ave/ Dunster,19,Cambridge,12.095238095238097
+432,M32019,Cambridgeside Pl at Land Blvd,15,Cambridge,7.428571428571429
+433,M32020,Harvard Law School at Mass Ave / Jarvis St,19,Cambridge,8.809523809523808
+434,M32021,Harvard University Gund Hall at Quincy St / Kirkland St,15,Cambridge,11.142857142857142
+435,M32022,Lower Cambridgeport at Magazine St / Riverside Rd,19,Cambridge,-13.523809523809522
+436,M32023,Harvard University / SEAS Cruft-Pierce Halls at 29 Oxford St,17,Cambridge,11.095238095238097
+437,M32024,Harvard University Radcliffe Quadrangle at Shepard St / Garden St,19,Cambridge,-5.571428571428571
+438,M32025,Linear Park - Mass. Ave. at Cameron Ave. ,19,Cambridge,-6.761904761904763
+439,M32026,359 Broadway - Broadway at Fayette Street,23,Cambridge,-15.619047619047619
+440,M32027,Binney St / Sixth St,19,Cambridge,8.333333333333332
+441,M32029,Porter Square Station,19,Cambridge,-6.857142857142858
+442,M32030,Dana Park,19,Cambridge,-12.904761904761903
+443,M32031,Danehy Park,17,Cambridge,-4.380952380952381
+444,M32032,Kendall Street,15,Cambridge,6.666666666666666
+445,M32033,Alewife Station at Russell Field,23,Cambridge,5.952380952380953
+446,M32034,EF - North Point Park,23,Cambridge,4.476190476190476
+447,M32035,Rogers St & Land Blvd,19,Cambridge,8.047619047619047
+448,M32036,Rindge Avenue - O'Neill Library,19,Cambridge,-3.6190476190476186
+449,M32037,Ames St at Main St,19,Cambridge,91.47619047619048
+450,M32038,Harvard University River Houses at DeWolfe St / Cowperthwaite St,20,Cambridge,-6.0
+451,M32039,Lesley University,15,Cambridge,-3.3809523809523814
+452,M32040,University Park,19,Cambridge,7.619047619047619
+453,M32041,MIT Pacific St at Purrington St,19,Cambridge,-13.523809523809526
+454,M32042,MIT Vassar St,53,Cambridge,-45.61904761904762
+455,M32043,Mt Auburn,19,Cambridge,1.7142857142857135
+456,M32044,Huron Ave At Vassal Lane,19,Cambridge,-3.047619047619048
+457,M32045,Museum of Science,19,Cambridge,-0.23809523809523814
+458,M32046,Alewife MBTA at Steel Place,19,Cambridge,11.333333333333336
+459,M32047,Sidney Research Campus/Erie Street at Waverly,19,Cambridge,-10.80952380952381
+460,M32048,Third at Binney,15,Cambridge,7.571428571428571
+461,M32049,Child Street at Brian P. Murphy Staircase,23,Cambridge,3.904761904761905
+462,M32050,Verizon Innovation Hub 10 Ware Street,19,Cambridge,0.3333333333333339
+463,M32051,Fresh Pond Reservation,17,Cambridge,-0.09523809523809534
+464,M32052,Cambridge Dept. of Public Works -147 Hampshire St.,19,Cambridge,-15.380952380952383
+465,M32053,One Memorial Drive,19,Cambridge,8.428571428571427
+466,M32054,699 Mt Auburn St,25,Cambridge,-3.9047619047619047
+467,M32055,Harvard St at Greene-Rose Heritage Park,19,Cambridge,-5.2857142857142865
+468,M32056,Mass Ave at Hadley/Walden,19,Cambridge,-3.1904761904761902
+469,M32057,Alpine Path at Concord Ave,19,Cambridge,-1.0952380952380953
+470,M32058,84 Cambridgepark Dr,27,Cambridge,-1.0476190476190477
+471,M32059,Ames St at Broadway,19,Cambridge,14.047619047619047
+472,M32060,700 Huron Ave,19,Cambridge,-2.523809523809524
+473,M32061,Mass Ave at Albany St,18,Cambridge,13.047619047619047
+474,M32062,Inman Square at Springfield St.,25,Cambridge,-17.0
+475,M32063,Sennott Park Broadway at Norfolk Street,19,Cambridge,-15.857142857142856
+476,M32064,75 Binney St,19,Cambridge,3.5238095238095237
+477,M32065,Kennedy-Longfellow School 158 Spring St,19,Cambridge,-12.047619047619047
+478,M32066,Discovery Park - 30 Acorn Park Drive,23,Cambridge,0.09523809523809534
+479,M32067,Berkshire Street at Cambridge Street,19,Cambridge,-15.238095238095237
+480,M32068,Graham and Parks School – Linnaean St at Walker St,19,Cambridge,-7.6190476190476195
+481,M32069,Smith Pl at Wilson Rd,19,Cambridge,3.4761904761904763
+482,M32070,MIT Carleton St at Amherst St,27,Cambridge,21.571428571428573
+483,M32071,MIT Hayward St at Amherst St,27,Cambridge,22.80952380952381
+484,M32072,Galileo Galilei Way at Main Street,19,Cambridge,15.761904761904763
+485,M32073,955 Mass Ave,19,Cambridge,-10.095238095238095
+486,M32074,Concord Ave at Spinelli Place,19,Cambridge,2.238095238095238
+487,M32075,Danehy Park at New Street,19,Cambridge,-0.04761904761904745
+488,M32076,Old Morse Park at Putnam Ave,15,Cambridge,-11.523809523809522
+489,M32077,Cambridge Crossing at North First Street,23,Cambridge,-3.000000000000001
+490,M32078,Galileo Galilei Way at Fulkerson St/Binney St,19,Cambridge,15.142857142857142
+491,M32079,Raymond Park at Walden St,19,Cambridge,-7.428571428571429
+492,M32080,Main Street/Albany Street/Technology Square,23,Cambridge,21.476190476190474
+493,M32081,Gore Street at Lambert Street,19,Cambridge,-9.523809523809524
+494,M32082,Broad Canal Way at Third Street,19,Cambridge,13.76190476190476
+495,M32083,John Ahern Field at Kennedy-Longfellow School,19,Cambridge,-7.666666666666666
+496,M32084,87-101 Cambridgepark Drive,23,Cambridge,0.6190476190476191
+497,M32085,Mass Ave/Lafayette Square,15,Cambridge,-0.0952380952380949
+498,M32086,Morgan Ave at North First St,23,Cambridge,-0.9523809523809526
+499,M32087,Church St,15,Cambridge,10.0
+500,M32088,55 Wheeler Street,23,Cambridge,-5.857142857142857
+501,M32089,Moore Youth Center,15,Cambridge,-11.0
+502,M32090,O'Brien Highway at First Street,19,Cambridge,-1.5238095238095237
+503,M32091,325 Binney St.,19,Cambridge,11.19047619047619
+504,M32092,Elevate at One Leighton,17,Cambridge,-8.047619047619047
+505,M32093,101 Smith Place,23,Cambridge,1.4761904761904763
+506,M32094,40 Thorndike St,19,Cambridge,-11.714285714285712
+507,M32095,Lechmere Canal Park,27,Cambridge,4.238095238095238
+508,M32096,Craigie St at Brattle St/Sparks St,15,Cambridge,-2.238095238095238
+509,M32097,125 Cambridgepark Dr,19,Cambridge,1.7142857142857144
+510,M32098,Broad Canal Way North,15,Cambridge,9.047619047619047
+511,M32099,Center Plaza,27,Cambridge,8.476190476190476
+512,M32100,Rindge Field,15,Cambridge,-0.09523809523809534
+513,M32101,Hastings Square,19,Cambridge,-6.238095238095238
+514,M32102,Donnelly Field,19,Cambridge,0.0
+515,M32103,Francis Ave at Bryant St,19,Cambridge,0.0
+516,M32104,Western Ave at Franklin St,15,Cambridge,0.0
+517,N32000,Centre St at Washington St,11,Newton,-0.6190476190476191
+518,N32001,Washington St at Crafts St,11,Newton,0.47619047619047616
+519,N32002,Nonantum Library,15,Newton,-0.09523809523809523
+520,N32003,Bacon St at Washington St,11,Newton,-0.2857142857142857
+521,N32005,West Newton,14,Newton,0.23809523809523808
+522,N32006,Watertown St at Albemarle Rd,11,Newton,-0.5714285714285714
+523,N32008,Union St at Herrick Rd,11,Newton,0.047619047619047616
+524,N32009,Boston College T,17,Newton,2.333333333333333
+525,N32010,Newton Highlands T,15,Newton,-0.4761904761904762
+526,N32011,California at Chapel,12,Newton,0.19047619047619047
+527,N32012,Beacon at Walnut,15,Newton,0.47619047619047616
+528,N32013,Newton Library,13,Newton,0.14285714285714285
+529,N32014,Washington St at Walnut St,11,Newton,-0.09523809523809523
+530,N32015,Auburndale,15,Newton,-0.23809523809523808
+531,N32018,Centre St at Commonwealth Ave,11,Newton,-0.6666666666666667
+532,R32002,Orr Sq (Shirley Ave),11,Revere,0.19047619047619047
+533,R32003,Beachmont Square at Suffolk Downs,11,Revere,-0.19047619047619047
+534,R32004,Northern Strand at Salem Street,11,Revere,-0.19047619047619047
+535,R32006,Revere City Hall,11,Revere,-0.19047619047619052
+536,R32007,Revere Public Library,11,Revere,-0.19047619047619047
+537,R32008,Eliot Circle Revere Beach,11,Revere,-0.047619047619047616
+538,R32009,Revere Beach - Markey Footbridge,11,Revere,-0.19047619047619047
+539,R32010,Griswald Fields ,11,Revere,-0.047619047619047616
+540,S32001,Somerville City Hall,19,Somerville,-4.6190476190476195
+541,S32002,Union Square - Somerville,19,Somerville,-11.523809523809524
+542,S32003,Beacon St at Washington / Kirkland,19,Somerville,-9.857142857142858
+543,S32004,Conway Park - Somerville Avenue,23,Somerville,-4.142857142857142
+544,S32005,Wilson Square,15,Somerville,-6.571428571428571
+545,S32006,Davis Square,25,Somerville,6.333333333333334
+546,S32007,Ball Sq,19,Somerville,-3.0
+547,S32008,Powder House Circle - Nathan Tufts Park,15,Somerville,-2.238095238095238
+548,S32009,Packard Ave at Powderhouse Blvd,15,Somerville,-0.7619047619047619
+549,S32010,Clarendon Hill at Broadway,15,Somerville,-3.9523809523809526
+550,S32011,Teele Square,15,Somerville,-4.2857142857142865
+551,S32013,Magoun Square at Trum Field,19,Somerville,-6.857142857142857
+552,S32014,Broadway St at Mt Pleasant St,19,Somerville,-2.761904761904762
+553,S32015,Foss Park,15,Somerville,-5.571428571428571
+554,S32016,Broadway at Central St,19,Somerville,-11.238095238095237
+555,S32017,East Somerville Library (Broadway and Illinois),15,Somerville,-5.761904761904762
+556,S32018,Assembly Square T,15,Somerville,0.8571428571428574
+557,S32019,Grove St at Community Path,15,Somerville,1.904761904761905
+558,S32021,Washington St at Myrtle St,15,Somerville,-7.476190476190477
+559,S32022,Community Path at Cedar Street,15,Somerville,-6.380952380952381
+560,S32023,30 Dane St,15,Somerville,1.8095238095238084
+561,S32034,Perry Park,19,Somerville,-9.04761904761905
+562,S32035,191 Beacon St,19,Somerville,-5.19047619047619
+563,S32036,Somerville City Hall Annex,19,Somerville,-3.6666666666666665
+564,S32037,Craigie St at Summer St,19,Somerville,-7.666666666666667
+565,S32038,Edgerly Education Center,15,Somerville,-7.571428571428572
+566,S32040,Community Path at Lowell St,19,Somerville,-7.7142857142857135
+567,S32041,Union Square East,19,Somerville,-8.142857142857142
+568,S32046,Gilman Square T at Medford St,19,Somerville,-5.3809523809523805
+569,S32047,Foley St at Grand Union Blvd,19,Somerville,0.9999999999999998
+570,S32048,Somerville High School & Central Library,17,Somerville,-1.7142857142857149
+571,S32050,Boynton Yards at 101 South Street,19,Somerville,2.428571428571429
+572,S32052,Somerville Hospital,15,Somerville,-5.0
+573,S32053,Chestnut St at Poplar St,19,Somerville,0.4761904761904763
+574,S32054,Union Square Station,19,Somerville,-5.761904761904762
+575,S32055,Grand Union Blvd at Revolution Dr,19,Somerville,0.23809523809523814
+576,S32056,Conway Park at Central Street (Temporary Winter Location),19,Somerville,-5.428571428571429
+577,S32057,Innerbelt at East Somerville Station,19,Somerville,1.2380952380952381
+578,S32060,Middlesex Ave at Foley St,19,Somerville,-0.47619047619047616
+579,T32001,Salem Ferry Landing,11,Revere,-0.09523809523809523
+580,T32002,Salem Willows Park,15,Revere,-0.42857142857142855
+581,T32003,Shetland Park - Congress at Peabody St,11,Revere,0.6190476190476191
+582,T32004,Mayor Salvo Path at Mill St,11,Revere,-0.19047619047619052
+583,T32005,Salem MBTA - Washington at Federal St,21,Revere,-0.9523809523809526
+584,T32006,Lafayette at Leach St,11,Revere,-0.23809523809523808
+585,T32007 ,Salem State University - Bike Path at Loring Ave,15,Revere,0.380952380952381
+586,T32008,Hawthorne Boulevard,9,Revere,0.04761904761904767
+587,T32009,Salem State University - North Campus,11,Revere,0.5714285714285714
+588,T32010,Forest River Park,11,Revere,0.38095238095238093
+589,T32011,Essex St at Dalton Parkway,11,Revere,-0.047619047619047616
+590,T32014,Goodhue St at Grove St,11,Revere,-0.14285714285714285
+591,T32015,North St at Liberty Hill Ave,11,Revere,-0.19047619047619047
+592,T32016,Bridge Street Neck,11,Revere,-0.3333333333333333
+593,T32017,Vinnin Square,11,Revere,0.0
+594,T32018,Derby Street,11,Revere,0.28571428571428575
+595,T32019,Flint St. at Bridge St.,11,Revere,0.047619047619047616
+596,V32001,7 Acre Park,15,Everett,-2.0952380952380953
+597,V32003,Everett Square (Broadway at Norwood St),14,Everett,-0.8095238095238095
+598,V32004,Broadway at Lynde St,15,Everett,-0.19047619047619047
+599,V32005,Encore,15,Everett,0.1428571428571429
+600,V32006,Glendale Square (Ferry St at Broadway),15,Everett,0.14285714285714285
+601,V32007,Swan St. Park,15,Everett,-0.5238095238095238
+602,V32008,Broadway at Maple St,14,Everett,-1.2380952380952381
+603,V32009,Pope John High School,15,Everett,-0.2857142857142857
+604,V32011,Broadway at Beacham St,15,Everett,-2.0952380952380953
+605,V32012,Hale Park,11,Everett,-0.5238095238095237
+606,V32013,Kearins Playground,11,Everett,-0.2857142857142857
+607,V32014,Wellington MBTA,19,Everett,6.571428571428571
+608,V32015,Gramsdorf Playground,14,Everett,-1.2857142857142858
+609,V32016,Chelsea St at Vine St,11,Everett,-1.9047619047619047
+610,V32017,Northern Strand - West St & Wellington Ave,11,Everett,-0.6190476190476191
+611,V32018,Santilli Hwy,15,Everett,-4.523809523809524
+612,W32001,Coolidge Sq.,12,Watertown,-1.9999999999999998
+613,W32002,Watertown Sq,15,Watertown,-0.04761904761904767
+614,W32004,Arsenal Yards,15,Watertown,1.0476190476190474
+615,W32005,Watertown City Hall,11,Watertown,0.6666666666666666
+616,W32006,160 Arsenal St,11,Watertown,-1.4285714285714284
+617,W32007,Nichols Ave. at Watertown-Cambridge Greenway,12,Watertown,-1.6666666666666667
+618,W32009,Arsenal on the Charles,19,Watertown,2.8095238095238093
+619,W32010,Watertown St at 5th Ave,19,Watertown,-0.6666666666666667
+620,W32011,99 Coolidge Ave,11,Watertown,1.7142857142857142
+621,W32012,Galen St at Watertown St,11,Watertown,0.2857142857142857
+622,W32013,Watertown High School,11,Watertown,0.0
+623,Z32997,Parker St at Huntington Ave,19,Boston,7.238095238095239
+624,Z32998,Broadway at Kittie Knox Bike Path,23,Cambridge,18.047619047619047
+625,Z32999,Cummins Highway at Blue Hill Ave T Stop,14,Boston,0.0
+626,Z33000,Greenfield Rd at Cummins Hwy,11,Boston,0.0
+627,ZZ32996,Auburn St. at Mystic River,11,Somerville,-0.04761904761904767
