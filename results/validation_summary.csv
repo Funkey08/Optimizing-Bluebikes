@@ -1,0 +1,10 @@
+quantity,value
+solver,Gurobi
+max_convexity_violation_tables,7.10543e-14
+max_convexity_violation_single_days,0
+lp_replay_samples,290
+lp_replay_max_abs_diff,0
+lp_max_fractional,0
+lp_dual_slope_mismatches,0
+station_days,18810
+station_days_range_exceeds_capacity,1315
