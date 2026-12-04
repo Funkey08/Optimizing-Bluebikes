@@ -1,0 +1,23 @@
+# Raw downloads (re-create with src/python/download_data.py)
+data/raw/
+# Large processed files (re-create with src/python/prepare_data.py)
+data/processed/trips.csv
+
+# Solver output and licences
+*.log
+gurobi.lic
+*.lic
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Word / Office lock files
+~$*
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
